@@ -1,0 +1,5 @@
+Q1. After extracting and cleaning the records, how many records are available for analysis?
+Q2. How many students belong to each department?
+Q3. What is the average CGPA?
+Q4. Which department has the highest average CGPA?
+Q5. Create a chart showing the average CGPA of each department. Which department has the highest average?
